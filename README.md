@@ -1,3 +1,61 @@
+# Job Card UI
+
+A responsive job/position card component built with React and Tailwind CSS. Displays a role title, tags, image, and description — great for job boards, portfolios, or listing pages.
+
+## Features
+
+- Fully responsive (stacks vertically on mobile, horizontal on larger screens)
+- Customizable via props: image, position, and two tags
+- Built with Tailwind CSS utility classes
+- Lightweight, no external dependencies beyond React
+
+## Tech Stack
+
+- React
+- Tailwind CSS
+
+## Installation
+
+```bash
+git clone https://github.com/your-username/job-card-ui.git
+cd job-card-ui
+npm install
+npm run dev
+```
+
+## Usage
+
+```jsx
+import Card from './components/Card'
+
+<Card
+  position="Junior Developer"
+  tag1="App"
+  tag2="Testing"
+  image="https://your-image-url.com/image.jpg"
+/>
+```
+
+## Props
+
+| Prop     | Type   | Default              | Description                     |
+|----------|--------|-----------------------|----------------------------------|
+| `image`  | string | placeholder image URL | Image shown in the card          |
+| `position` | string | "To be employed"   | Job/role title                   |
+| `tag1`   | string | "Tag1"                | First tag label                  |
+| `tag2`   | string | "Tag2"                | Second tag label                 |
+
+## License
+
+MIT
+
+
+
+
+
+
+
+
 # React + Vite
 
 This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
